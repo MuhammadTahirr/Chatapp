@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+@theme {
+  --color-koela-orange: #FF5733;
+  --color-koela-blue: #4A6cf7;
+  --color-koela-gray: #F8F9FA;
+  --color-koela-border: #E9ECEF;
+  --color-koela-text: #212529;
+  --color-koela-muted: #6C757D;
+}
+
+@layer base {
+  body {
+    @apply text-koela-text bg-koela-gray font-sans antialiased h-screen overflow-hidden;
+  }
+}
+
+/* Custom scrollbar for modern look */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
